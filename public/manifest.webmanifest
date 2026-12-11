@@ -1,0 +1,16 @@
+{
+  "name": "Gonar",
+  "short_name": "Gonar",
+  "description": "AI crop-yield forecasting that turns satellite imagery and weather data into district-level yield forecasts and risk alerts for Nigerian farmland, so governments and agribusinesses can act before shortages hit.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#f6f1e3",
+  "theme_color": "#f6f1e3",
+  "icons": [
+    {
+      "src": "/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ]
+}
