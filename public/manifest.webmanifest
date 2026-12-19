@@ -4,8 +4,8 @@
   "description": "AI crop-yield forecasting that turns satellite imagery and weather data into district-level yield forecasts and risk alerts for Nigerian farmland, so governments and agribusinesses can act before shortages hit.",
   "start_url": "/",
   "display": "standalone",
-  "background_color": "#f6f1e3",
-  "theme_color": "#f6f1e3",
+  "background_color": "#f5f3ec",
+  "theme_color": "#f5f3ec",
   "icons": [
     {
       "src": "/favicon.svg",

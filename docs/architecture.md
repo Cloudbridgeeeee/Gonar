@@ -1,4 +1,4 @@
-# Gonar — proposed AWS architecture
+# Gonar: proposed AWS architecture
 
 Gonar is designed on AWS to process national-scale satellite imagery every few days, refresh forecasts automatically and serve them to dashboards and APIs.
 
@@ -59,16 +59,16 @@ Drafts plain-language season briefs from published forecasts, always reviewed by
 
 ## Principles
 
-- **Reproducible forecasts** — Versioned inputs mean any forecast can be traced and explained.
-- **Uncertainty included** — Every number comes with its range.
-- **National scale, on demand** — Processing scales with each satellite pass.
+- **Reproducible forecasts**. Versioned inputs mean any forecast can be traced and explained.
+- **Uncertainty included**. Every number comes with its range.
+- **National scale, on demand**. Processing scales with each satellite pass.
 
 ## Safeguards
 
-- **Analysts sign off** — Published forecasts and briefs are reviewed by an analyst before release.
-- **Ranges, not promises** — Every forecast shows its uncertainty, wider early in the season.
-- **Areas, not farmers** — Forecasts are for districts and crops, never for scoring individual farmers.
-- **Secure access** — API keys, role-based access and audit logs for every customer.
+- **Analysts sign off**. Published forecasts and briefs are reviewed by an analyst before release.
+- **Ranges, not promises**. Every forecast shows its uncertainty, wider early in the season.
+- **Areas, not farmers**. Forecasts are for districts and crops, never for scoring individual farmers.
+- **Secure access**. API keys, role-based access and audit logs for every customer.
 
 ## MVP scope
 
