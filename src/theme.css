@@ -1,23 +1,23 @@
 /* Brand tokens for Gonar. Night sky and grain gold: the view from orbit and the harvest below it.
    Generated from the theme in src/config/business.ts. */
 @theme {
-  --font-display: "Urbanist", ui-sans-serif, system-ui, -apple-system, sans-serif;
+  --font-display: "Syne", ui-sans-serif, system-ui, -apple-system, sans-serif;
   --font-sans: "Urbanist", ui-sans-serif, system-ui, -apple-system, sans-serif;
   --font-mono: "Geist Mono", ui-monospace, "SF Mono", Menlo, monospace;
 
-  --color-canvas: #f5f3ec;
-  --color-surface: #fbfaf8;
-  --color-raised: #e5e3dd;
+  --color-canvas: #f9f5e8;
+  --color-surface: #fdfbf6;
+  --color-raised: #e9e5da;
   --color-ink: #0f1319;
-  --color-soft: #4f5254;
-  --color-faint: #8e8e8d;
+  --color-soft: #515253;
+  --color-faint: #908f8b;
   --color-line: #0f1319;
   --color-accent: #22313f;
   --color-accent2: #e9c46a;
-  --color-accent3: #f1e3c0;
-  --color-mint: #dadad6;
+  --color-accent3: #f4e4bd;
+  --color-mint: #dddcd2;
   --color-deep: #18232d;
-  --color-on-accent: #f5f3ec;
+  --color-on-accent: #f9f5e8;
   --color-good: #2f7d5b;
   --color-warn: #c98a1e;
   --color-bad: #c2412d;
@@ -29,6 +29,6 @@
 
 :root {
   color-scheme: light;
-  --display-weight: 650;
+  --display-weight: 800;
   --display-tracking: -0.03em;
 }
